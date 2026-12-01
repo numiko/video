@@ -10,7 +10,6 @@ lerna-debug.log*
 node_modules
 dist-ssr
 *.local
-docs/
 
 coverage/*
 
@@ -34,5 +33,5 @@ reports/
 /blob-report/
 /playwright/.cache/
 
-# Local Netlify folder
-.netlify
+# Ignore docs
+docs/
