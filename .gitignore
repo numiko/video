@@ -35,3 +35,6 @@ reports/
 
 # Ignore docs
 docs/
+
+# TypeScript build info
+tsconfig.tsbuildinfo
