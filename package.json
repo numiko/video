@@ -24,7 +24,6 @@
     "test:ui": "playwright test --ui",
     "test:report": "playwright show-report",
     "generate-docs": "typedoc lib/Video.ts",
-    "deploy-docs": "netlify deploy --dir=docs --site=abb62b7d-c4b7-48d5-a9de-2ff0e7a7ea26 --alias=v$(node -p \"require('./package.json').version\") && netlify deploy --dir=docs --site=abb62b7d-c4b7-48d5-a9de-2ff0e7a7ea26 --prod",
     "release": "release-it"
   },
   "main": "./dist/Video.umd.js",
@@ -50,7 +49,6 @@
     "@vimeo/player": "^2.30.4",
     "eslint": "^10.15.0",
     "globals": "^17.10.0",
-    "netlify-cli": "^27.16.3",
     "release-it": "^21.0.2",
     "timing-object": "^3.1.94",
     "typedoc": "^0.28.14",
@@ -86,8 +84,7 @@
       ],
       "after:bump": [
         "npm run generate-docs",
-        "npm run build",
-        "npm run deploy-docs"
+        "npm run build"
       ]
     }
   }
